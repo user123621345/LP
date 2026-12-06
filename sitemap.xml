@@ -28,12 +28,12 @@
     <loc>https://larpwallet.pro/</loc>
     <lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://larpwallet.pro/assets/img/trust-home-blue-780.webp</image:loc></image:image>
-    <image:image><image:loc>https://larpwallet.pro/assets/img/ghost-home-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/phantom-home-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/exodus-home-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/ledger-home-dark-780.webp</image:loc></image:image>
-    <image:image><image:loc>https://larpwallet.pro/assets/img/bank-home-glow-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/revolut-home-glow-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/fomo-home-780.webp</image:loc></image:image>
-    <image:image><image:loc>https://larpwallet.pro/assets/img/money-btc-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/cash-app-btc-780.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://larpwallet.pro/privacy/</loc>
@@ -51,17 +51,17 @@
     <image:image><image:loc>https://larpwallet.pro/assets/img/exodus-cash-780.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://larpwallet.pro/wallets/ghost/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <image:image><image:loc>https://larpwallet.pro/assets/img/ghost-coin-780.webp</image:loc></image:image>
-    <image:image><image:loc>https://larpwallet.pro/assets/img/ghost-trade-780.webp</image:loc></image:image>
-    <image:image><image:loc>https://larpwallet.pro/assets/img/ghost-history-780.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://larpwallet.pro/wallets/ledger/</loc>
     <lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://larpwallet.pro/assets/img/ledger-home-white-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/ledger-coin-780.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://larpwallet.pro/wallets/phantom/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/phantom-coin-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/phantom-trade-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/phantom-history-780.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://larpwallet.pro/wallets/trust/</loc>
@@ -75,8 +75,8 @@
   <url>
     <loc>https://larpwallet.pro/wallets/</loc>
     <lastmod>2026-12-05</lastmod>
-    <image:image><image:loc>https://larpwallet.pro/assets/img/bank-crypto-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/revolut-crypto-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/fomo-token-780.webp</image:loc></image:image>
-    <image:image><image:loc>https://larpwallet.pro/assets/img/money-send-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/cash-app-send-780.webp</image:loc></image:image>
   </url>
 </urlset>

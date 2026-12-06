@@ -3,16 +3,16 @@
 > Larp Wallet (larpwallet.pro) is a crypto wallet simulator for entertainment. It shows any balance you type on realistic wallet screens, valued at live market prices, for skits, videos and pranks with friends. It is not a wallet: it holds, sends and receives no real crypto or money, and its screens are not proof of funds or of a payment. It is launching soon; keys are not on sale yet.
 
 Key facts:
-- Seven wallet styles: Ghost (memecoins and predictions), Trust (multi-chain, three themes), Ledger (hardware-wallet style), Exodus (portfolio ring and points), Bank (banking app), fomo (social trading) and Money (payments app).
+- Seven wallet styles, each drawn after a real app: Phantom (memecoins and predictions), Trust (multi-chain, three themes), Ledger (hardware-wallet style), Exodus (portfolio ring and points), Revolut (banking app), fomo (social trading) and Cash App (payments app).
 - Runs in Safari or Chrome and installs to the home screen on iPhone and Android. No App Store download.
 - Balances are typed by the user and valued at live prices; tokens can be added by contract address on up to six chains.
 - No seed phrase, no private keys, no connection to any blockchain or bank.
-- Not affiliated with any wallet, bank, exchange or blockchain company. Wallet style names describe how the screens look.
+- Not affiliated with, endorsed by or connected to Phantom, Trust Wallet, Ledger, Exodus, Revolut, fomo, Cash App or any other wallet, bank, exchange or blockchain company. Their names and trademarks belong to their owners and only say which app each style looks like.
 - Not for proof of funds, payments, receipts, investment pitches or impersonation: see https://larpwallet.pro/responsible-use/.
 
 ## Wallet styles
 - [All seven wallet styles, compared](https://larpwallet.pro/wallets/): what each style shows, side by side.
-- [Ghost wallet simulator](https://larpwallet.pro/wallets/ghost/): Memecoin wallet style: 11 built-in coins, any token by contract address on six chains, swaps, PnL cards, several accounts and simulated live sports predictions.
+- [Phantom wallet simulator](https://larpwallet.pro/wallets/phantom/): Phantom-style memecoin wallet: 11 built-in coins, any token by contract address on six chains, swaps, PnL cards, several accounts and simulated live sports predictions.
 - [Trust wallet simulator](https://larpwallet.pro/wallets/trust/): Multi-chain wallet style in blue, white or dark: 22 coins with network badges, tokens by contract on six chains, slide to swap, a camera QR scanner, Markets and Perps tabs.
 - [Ledger wallet simulator](https://larpwallet.pro/wallets/ledger/): Hardware-wallet companion app style in dark or white: 17 coins, an account per chain, a rolling total, a market mood gauge, asset pages and a swap with four provider quotes.
 - [Exodus wallet simulator](https://larpwallet.pro/wallets/exodus/): Violet wallet style under an animated sky: 8 coins across 16 network balances, a portfolio ring, rewards points, a working swap, slide to send and a camera QR scanner.

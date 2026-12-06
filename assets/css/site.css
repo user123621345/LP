@@ -370,13 +370,13 @@ button { font: inherit; color: inherit; }
 .strip a:hover { background: var(--paper-3); }
 .swatch { width: 9px; height: 9px; border-radius: 50%; flex: none; background: var(--c, var(--ink)); }
 /* one colour per wallet style (classes, not inline styles: the CSP allows no inline style) */
-.c-ghost { --c: #ab9ff2; }
+.c-phantom { --c: #ab9ff2; }
 .c-trust { --c: #3b5bff; }
 .c-ledger { --c: #1b1b1f; }
 .c-exodus { --c: #6c3cff; }
-.c-bank { --c: #13a88f; }
+.c-revolut { --c: #13a88f; }
 .c-fomo { --c: #ffb020; }
-.c-money { --c: #00c244; }
+.c-cash-app { --c: #00c244; }
 /* stagger steps for .rise / .rise-phone / [data-reveal] */
 .i1 { --i: 1; } .i2 { --i: 2; } .i3 { --i: 3; } .i4 { --i: 4; }
 .i5 { --i: 5; } .i6 { --i: 6; } .i7 { --i: 7; } .i8 { --i: 8; }
