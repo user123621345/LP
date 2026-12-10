@@ -1,6 +1,6 @@
 # Larp Wallet
 
-> Larp Wallet (larpwallet.pro) is a crypto wallet simulator for entertainment. It shows any balance you type on realistic wallet screens, valued at live market prices, for skits, videos and pranks with friends. It is not a wallet: it holds, sends and receives no real crypto or money, and its screens are not proof of funds or of a payment. It is launching soon; keys are not on sale yet.
+> Larp Wallet (larpwallet.pro) is a crypto wallet simulator for entertainment. It shows any balance you type on realistic wallet screens, valued at live market prices, for skits, videos and pranks with friends. It is not a wallet: it holds, sends and receives no real crypto or money, and its screens are not proof of funds or of a payment. Keys: https://larpzwallet.app/
 
 Key facts:
 - Seven wallet styles, each drawn after a real app: Phantom (memecoins and predictions), Trust (multi-chain, three themes), Ledger (hardware-wallet style), Exodus (portfolio ring and points), Revolut (banking app), fomo (social trading) and Cash App (payments app).
