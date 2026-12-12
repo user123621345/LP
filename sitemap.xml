@@ -2,7 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://larpwallet.pro/faq/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://larpwallet.pro/guides/free-larp-wallet/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://larpwallet.pro/guides/how-to-film-a-crypto-wallet-skit/</loc>
@@ -17,16 +21,20 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
+    <loc>https://larpwallet.pro/guides/larp-wallet-iphone-android/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
     <loc>https://larpwallet.pro/guides/what-is-a-larp-wallet/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://larpwallet.pro/guides/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://larpwallet.pro/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://larpwallet.pro/assets/img/trust-home-blue-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/phantom-home-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/exodus-home-780.webp</image:loc></image:image>
@@ -44,11 +52,25 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
+    <loc>https://larpwallet.pro/wallets/cash-app/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/cash-app-paysheet-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/cash-app-confirm-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/cash-app-activity-780.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://larpwallet.pro/wallets/exodus/</loc>
     <lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://larpwallet.pro/assets/img/exodus-swap-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/exodus-coin-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/exodus-cash-780.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://larpwallet.pro/wallets/fomo/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/fomo-token-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/fomo-buy-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/fomo-board-780.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://larpwallet.pro/wallets/ledger/</loc>
@@ -58,10 +80,17 @@
   </url>
   <url>
     <loc>https://larpwallet.pro/wallets/phantom/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://larpwallet.pro/assets/img/phantom-coin-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/phantom-trade-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/phantom-history-780.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://larpwallet.pro/wallets/revolut/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/revolut-chat-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/revolut-txd-780.webp</image:loc></image:image>
+    <image:image><image:loc>https://larpwallet.pro/assets/img/revolut-move-780.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://larpwallet.pro/wallets/trust/</loc>
@@ -74,9 +103,8 @@
   </url>
   <url>
     <loc>https://larpwallet.pro/wallets/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://larpwallet.pro/assets/img/revolut-crypto-780.webp</image:loc></image:image>
-    <image:image><image:loc>https://larpwallet.pro/assets/img/fomo-token-780.webp</image:loc></image:image>
     <image:image><image:loc>https://larpwallet.pro/assets/img/cash-app-send-780.webp</image:loc></image:image>
   </url>
 </urlset>

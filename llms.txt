@@ -12,16 +12,21 @@ Key facts:
 
 ## Wallet styles
 - [All seven wallet styles, compared](https://larpwallet.pro/wallets/): what each style shows, side by side.
-- [Phantom wallet simulator](https://larpwallet.pro/wallets/phantom/): Phantom-style memecoin wallet: 11 built-in coins, any token by contract address on six chains, swaps, PnL cards, several accounts and simulated live sports predictions.
+- [Phantom larp wallet](https://larpwallet.pro/wallets/phantom/): Phantom-style larp wallet for memecoins: 11 built-in coins, any token by contract address on six chains, swaps, PnL cards, several accounts and simulated live sports predictions.
 - [Trust wallet simulator](https://larpwallet.pro/wallets/trust/): Multi-chain wallet style in blue, white or dark: 22 coins with network badges, tokens by contract on six chains, slide to swap, a camera QR scanner, Markets and Perps tabs.
 - [Ledger wallet simulator](https://larpwallet.pro/wallets/ledger/): Hardware-wallet companion app style in dark or white: 17 coins, an account per chain, a rolling total, a market mood gauge, asset pages and a swap with four provider quotes.
 - [Exodus wallet simulator](https://larpwallet.pro/wallets/exodus/): Violet wallet style under an animated sky: 8 coins across 16 network balances, a portfolio ring, rewards points, a working swap, slide to send and a camera QR scanner.
+- [Revolut larp app](https://larpwallet.pro/wallets/revolut/): Revolut-style larp bank app: one balance in any of 23 currencies, payments to anyone by @tag with a chat-style history, money moved between currencies, cards with a running light, a spending chart, a Crypto tab with 8 coins at live prices, four themes and 18 colours.
+- [fomo larp app](https://larpwallet.pro/wallets/fomo/): fomo-style social trading larp app: 20 built-in coins, any token by contract address on six chains, token pages with nine chart timeframes, slide to buy, PnL cards with trade replay videos, and a leaderboard, feed and Weekly Top Trades from real traders.
+- [Larp Cash App](https://larpwallet.pro/wallets/cash-app/): Cash App-style larp money app: a cash balance and savings, the green Pay keypad, pay anyone by name with a note, a Bitcoin page with a chart over five ranges, simulated bitcoin sends and receives, a card that spins in 3D in six designs, and an Activity tab with a receipt for every payment.
 
 ## Guides
 - [What is a larp wallet?](https://larpwallet.pro/guides/what-is-a-larp-wallet/): A larp wallet is a crypto wallet simulator that shows any balance on realistic wallet screens. What the word means, how it works, and what it can’t do.
 - [Is a larp wallet safe and legal?](https://larpwallet.pro/guides/is-a-larp-wallet-legal/): A larp wallet that never asks for a seed phrase can’t touch your crypto, and using one for fun is lawful. Using it to deceive anyone for money is fraud.
 - [How to spot a fake crypto balance](https://larpwallet.pro/guides/how-to-spot-a-fake-crypto-balance/): Simulators can fake any balance, alert or payment screen. Five checks that reveal a fake crypto balance or payment, the red flags, and where to report.
 - [How to film a crypto wallet skit](https://larpwallet.pro/guides/how-to-film-a-crypto-wallet-skit/): A playbook for crypto wallet skits: write the reveal, set balances in a wallet simulator, record a clean screen and label it so nobody gets fooled.
+- [Is there a free larp wallet?](https://larpwallet.pro/guides/free-larp-wallet/): Is there a free larp wallet? What free ones leave out, why free APK, IPA and cracked copies are risky, and what a Larp Wallet key gets you instead.
+- [How to install Larp Wallet on iPhone and Android](https://larpwallet.pro/guides/larp-wallet-iphone-android/): There’s no Larp Wallet APK or IPA: it installs from Safari on iPhone or Chrome on Android, with its own home-screen icon. The steps, in about two minutes.
 
 ## Help and policies
 - [FAQ](https://larpwallet.pro/faq/): what Larp Wallet is, how it works, safety, rules and launch.
